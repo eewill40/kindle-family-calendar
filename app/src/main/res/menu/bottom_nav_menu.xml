@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/monthFragment"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Month" />
+    <item
+        android:id="@+id/dayFragment"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Day" />
+</menu>

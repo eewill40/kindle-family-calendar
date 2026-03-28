@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calendar dimensions -->
+    <dimen name="calendar_day_size">40dp</dimen>
+    <dimen name="calendar_day_text_size">14sp</dimen>
+    <dimen name="event_dot_size">6dp</dimen>
+    <dimen name="timeline_hour_height">60dp</dimen>
+    <dimen name="timeline_width">50dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_small">4dp</dimen>
+    <dimen name="spacing_medium">8dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="spacing_xlarge">24dp</dimen>
+
+    <!-- Card dimensions -->
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+</resources>

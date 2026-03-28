@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/monthFragment">
+
+    <fragment
+        android:id="@+id/monthFragment"
+        android:name="com.kindlecalendar.app.ui.calendar.MonthFragment"
+        android:label="Month"
+        tools:layout="@layout/fragment_calendar">
+        <action
+            android:id="@+id/action_global_to_today"
+            app:destination="@id/monthFragment"
+            app:popUpTo="@id/monthFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dayFragment"
+        android:name="com.kindlecalendar.app.ui.calendar.DayFragment"
+        android:label="Day"
+        tools:layout="@layout/fragment_day">
+        <action
+            android:id="@+id/action_global_to_today"
+            app:destination="@id/dayFragment"
+            app:popUpTo="@id/dayFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+</navigation>
